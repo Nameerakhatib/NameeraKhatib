@@ -1,0 +1,34 @@
+.container {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+/* Input + edit input */
+.task-input {
+  width: 100%;
+  height: 45px;
+  padding: 10px;
+  font-size: 16px;
+
+  white-space: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+/* Todo text display */
+.task-text {
+  display: block;
+  white-space: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  max-width: 100%;
+}
+
+/* Todo item */
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
